@@ -1,0 +1,47 @@
+[
+  {
+    "id": "C001",
+    "name": "Alice Johnson",
+    "skills": ["JavaScript", "React", "Node.js", "TypeScript", "MongoDB", "AWS"],
+    "yearsOfExperience": 5,
+    "location": "San Francisco",
+    "salaryExpectation": 120000,
+    "resumeText": "Experienced full-stack developer with 5 years of experience building scalable web applications using React, Node.js, and cloud technologies."
+  },
+  {
+    "id": "C002",
+    "name": "Bob Smith",
+    "skills": ["Python", "Django", "PostgreSQL", "Docker", "REST APIs"],
+    "yearsOfExperience": 3,
+    "location": "New York",
+    "salaryExpectation": 95000,
+    "resumeText": "Backend developer specializing in Python and Django."
+  },
+  {
+    "id": "C003",
+    "name": "Carol Williams",
+    "skills": ["React", "TypeScript", "Next.js", "Tailwind CSS"],
+    "yearsOfExperience": 4,
+    "location": "Remote",
+    "salaryExpectation": 110000,
+    "resumeText": "Frontend specialist with expertise in React and TypeScript."
+  },
+  {
+    "id": "C004",
+    "name": "David Chen",
+    "skills": ["Java", "Spring Boot", "MySQL", "Kubernetes"],
+    "yearsOfExperience": 7,
+    "location": "Seattle",
+    "salaryExpectation": 140000,
+    "resumeText": "Senior backend engineer with strong Java experience."
+  },
+  {
+    "id": "C005",
+    "name": "Emma Davis",
+    "skills": ["JavaScript", "React", "Node.js", "Express"],
+    "yearsOfExperience": 2,
+    "location": "Austin",
+    "salaryExpectation": 80000,
+    "resumeText": "Junior full-stack developer eager to grow."
+  }
+]
